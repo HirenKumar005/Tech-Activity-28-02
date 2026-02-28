@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety and Culture</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Safety & Culture</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-container">
+                <h1 class="reveal">Fostering a Safer <br><span class="text-gradient">Tomorrow</span></h1>
+                <p class="reveal delay-1">Empower your workplace with comprehensive safety culture programs. Reduce
+                    risks, improve compliance, and protect what matters most.</p>
+                <div class="hero-buttons reveal delay-2">
+                    <a href="#pricing" class="btn btn-primary">View Our Plans</a>
+                    <a href="#contact" class="btn btn-outline">Consult With Us</a>
+                </div>
+            </div>
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+        </section>
+
+        <!-- Trusted By Section -->
+        <section class="trusted-by">
+            <div class="container">
+                <p class="trusted-title reveal">Trusted by innovative teams worldwide</p>
+                <div class="logo-marquee reveal delay-1">
+                    <div class="marquee-content">
+                        <span>LuminaCorp</span>
+                        <span>GlobalSafe</span>
+                        <span>Nexus Industries</span>
+                        <span>Apex Build</span>
+                        <span>Horizon Logistics</span>
+                        <!-- Duplicate for seamless loop -->
+                        <span>LuminaCorp</span>
+                        <span>GlobalSafe</span>
+                        <span>Nexus Industries</span>
+                        <span>Apex Build</span>
+                        <span>Horizon Logistics</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title reveal">Why Choose Us</h2>
+                <p class="section-subtitle reveal delay-1">We don't just provide guidelines; we transform your company's
+                    DNA to prioritize safety seamlessly.</p>
+                <div class="features-grid">
+                    <div class="feature-card reveal delay-1">
+                        <div class="feature-icon bg-blue-100 text-blue-600">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Proactive Protection</h3>
+                        <p>Identify and mitigate risks before they evolve into incidents. Our predictive models keep you
+                            ahead.</p>
+                    </div>
+                    <div class="feature-card reveal delay-2">
+                        <div class="feature-icon bg-green-100 text-green-600">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                            </svg>
+                        </div>
+                        <h3>Real-time Analytics</h3>
+                        <p>Monitor compliance and safety metrics live. Get actionable insights delivered to your
+                            dashboard instantly.</p>
+                    </div>
+                    <div class="feature-card reveal delay-3">
+                        <div class="feature-icon bg-purple-100 text-purple-600">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Cultural Integration</h3>
+                        <p>Train your workforce effectively. We build engaging modules that make safety second nature.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats" class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item reveal">
+                        <div class="stat-icon">🛡️</div>
+                        <h3 class="stat-number" data-target="50">0</h3>
+                        <p class="stat-label">Safety Programs</p>
+                    </div>
+                    <div class="stat-item reveal delay-1">
+                        <div class="stat-icon">👥</div>
+                        <h3 class="stat-number" data-target="2500">0</h3>
+                        <p class="stat-label">Employees Trained</p>
+                    </div>
+                    <div class="stat-item reveal delay-2">
+                        <div class="stat-icon">🏢</div>
+                        <h3 class="stat-number" data-target="150">0</h3>
+                        <p class="stat-label">Happy Clients</p>
+                    </div>
+                    <div class="stat-item reveal delay-3">
+                        <div class="stat-icon">⭐</div>
+                        <h3 class="stat-number" data-target="10">0</h3>
+                        <p class="stat-label">Awards Won</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2 class="section-title reveal">See Us In Action</h2>
+                <p class="section-subtitle reveal delay-1">Explore how we are transforming workplace safety worldwide.
+                </p>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal delay-1">
+                        <img src="safety.png" alt="Safety Training on Construction Site">
+                        <div class="gallery-overlay">
+                            <h3>On-Site Training</h3>
+                            <p>Real-world application of safety protocols.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal delay-2">
+                        <img src="culture.png" alt="Modern Office Culture and Safety">
+                        <div class="gallery-overlay">
+                            <h3>Office Safety Culture</h3>
+                            <p>Building environments where teams thrive.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal delay-3">
+                        <img src="warehouse.png" alt="Warehouse Safety Inspection">
+                        <div class="gallery-overlay">
+                            <h3>Industrial Compliance</h3>
+                            <p>Rigorous checks to ensure operational safety.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <h2 class="section-title reveal">Pricing Plans</h2>
+                <p class="section-subtitle reveal delay-1">Choose the perfect safety solution for your organization.</p>
+                <div class="pricing-grid">
+                    <!-- Starter Plan -->
+                    <div class="pricing-card reveal delay-1">
+                        <h3>Starter</h3>
+                        <div class="price">
+                            <span class="currency">$</span><span class="amount">49</span><span class="period">/mo</span>
+                        </div>
+                        <p class="plan-desc">For small teams just getting started with safety compliance.</p>
+                        <ul class="features">
+                            <li><i class="icon-check"></i> Basic Safety Guidelines</li>
+                            <li><i class="icon-check"></i> Monthly Compliance Checks</li>
+                            <li><i class="icon-check"></i> Email Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Get Started</a>
+                    </div>
+
+                    <!-- Professional Plan -->
+                    <div class="pricing-card popular reveal delay-2">
+                        <div class="badge">Most Popular</div>
+                        <h3>Professional</h3>
+                        <div class="price">
+                            <span class="currency">$</span><span class="amount">99</span><span class="period">/mo</span>
+                        </div>
+                        <p class="plan-desc">Advanced tools for growing organizations focused on culture.</p>
+                        <ul class="features">
+                            <li><i class="icon-check"></i> Everything in Starter</li>
+                            <li><i class="icon-check"></i> Culture Assessment Tools</li>
+                            <li><i class="icon-check"></i> Bi-weekly Training Modules</li>
+                            <li><i class="icon-check"></i> Priority Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Get Started</a>
+                    </div>
+
+                    <!-- Enterprise Plan -->
+                    <div class="pricing-card reveal delay-3">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">$</span><span class="amount">249</span><span
+                                class="period">/mo</span>
+                        </div>
+                        <p class="plan-desc">Comprehensive safety management for large-scale operations.</p>
+                        <ul class="features">
+                            <li><i class="icon-check"></i> Everything in Professional</li>
+                            <li><i class="icon-check"></i> Custom Safety Protocols</li>
+                            <li><i class="icon-check"></i> Dedicated Account Manager</li>
+                            <li><i class="icon-check"></i> On-site Audits (Annual)</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title reveal">Get in Touch</h2>
+                <p class="section-subtitle reveal delay-1">Ready to improve your workplace safety culture? Drop us a
+                    message.</p>
+                <div class="contact-wrapper reveal delay-2">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe">
+                            <span class="error-msg" id="nameError">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com">
+                            <span class="error-msg" id="emailError">Please enter a valid email address</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="How can we help you?"></textarea>
+                            <span class="error-msg" id="messageError">Please enter a message</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                        <div id="formSuccess" class="success-msg">Thank you! Your message has been sent.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Safety and Culture. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
